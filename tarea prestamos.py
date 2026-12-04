@@ -49,4 +49,6 @@ for mes in range(1, meses + 1):
     interes_mes = saldo * tasa_decimal
     abono_capital = cuota - interes_mes
     saldo = max(0, saldo - abono_capital)
-    print(f"Mes {mes} | Interés: ${interes_mes:,.2f} | Abono: ${abono_capital:,.2f} | Saldo: ${saldo:,.2f}") Abono: ${abono_capital:,.2f}")
+    print(f"{mes:<6} | ${cuota:>13,.2f} | ${interes_mes:>13,.2f} | ${abono_capital:>15,.2f} | ${saldo:>15,.2f}")
+
+print("=" * 78)
