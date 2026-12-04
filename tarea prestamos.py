@@ -17,6 +17,15 @@ while True:
 meses = int(input("2. ¿A cuántos meses de plazo pediste el prestamo?: "))
 interes = float(input("3. ¿Cuál es la tasa de interés mensual que te dieron (%)?: "))
 
+while True:
+    try:
+        interes = float(input("3. ¿Cuál es la tasa de interés mensual que te dieron (%)?: "))
+        if interes > 0:
+            break
+        print("Error: La tasa de interés debe ser mayor a cero.")
+    except ValueError:
+        print("Error: Por favor ingresa solo números válidos (ej. 3.5 o 5).")
+
 print("-" * 60)
 print("¡Datos registrados correctamente!")
 
