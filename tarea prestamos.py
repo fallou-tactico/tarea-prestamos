@@ -8,9 +8,11 @@ print("-" * 60)
 while True:
     try:
         cantidad = float(input("1. ¿Cuánto dinero solisitaste ?: $"))
-        break
+        if cantidad > 0:
+            break
+        print("Error: El monto del préstamo debe ser mayor a cero.")
     except ValueError:
-        print("Error: Por favor ingresa solo números  (ej. 9000 o 1879.50).")
+        print("Error: Por favor ingresa solo números  (ej. 5000 o 1500.50).")
 
 meses = int(input("2. ¿A cuántos meses de plazo pediste el prestamo?: "))
 interes = float(input("3. ¿Cuál es la tasa de interés mensual que te dieron (%)?: "))
@@ -21,4 +23,5 @@ print("¡Datos registrados correctamente!")
 tasa_decimal = interes / 100
 
 cuota = cantidad * (tasa_decimal / (1 - (1 + tasa_decimal) ** -meses))
+print(f"\nTu cuota mensual fija será de: ${cuota:,.2f}")meses))
 print(f"\nTu cuota mensual fija será de: ${cuota:,.2f}")
