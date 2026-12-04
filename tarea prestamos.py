@@ -11,3 +11,5 @@ interes = float(input("3. ¿Cuál es la tasa de interés mensual que te dieron (
 
 print("-" * 60)
 print("¡Datos registrados correctamente!")
+
+tasa_decimal = interes / 100
