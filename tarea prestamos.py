@@ -20,6 +20,20 @@ interes = float(input("3. ¿Cuál es la tasa de interés mensual que te dieron (
 print("-" * 60)
 print("¡Datos registrados correctamente!")
 
+while True:
+    try:
+        meses = int(input("2. ¿A cuántos meses de plazo pediste el prestamo?: "))
+        if meses > 0:
+            break
+        print("Error: El plazo en meses debe ser mayor a cero.")
+    except ValueError:
+        print("Error: Por favor ingresa un número entero válido (ej. 6, 12, 24).")
+
+interes = float(input("3. ¿Cuál es la tasa de interés mensual que te dieron (%)?: "))
+
+print("-" * 60)
+print("¡Datos registrados correctamente!")
+
 tasa_decimal = interes / 100
 
 cuota = cantidad * (tasa_decimal / (1 - (1 + tasa_decimal) ** -meses))
