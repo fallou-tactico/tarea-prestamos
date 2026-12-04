@@ -48,4 +48,5 @@ saldo = cantidad
 for mes in range(1, meses + 1):
     interes_mes = saldo * tasa_decimal
     abono_capital = cuota - interes_mes
-    print(f"Mes {mes} | Interés: ${interes_mes:,.2f} | Abono: ${abono_capital:,.2f}")
+    saldo = max(0, saldo - abono_capital)
+    print(f"Mes {mes} | Interés: ${interes_mes:,.2f} | Abono: ${abono_capital:,.2f} | Saldo: ${saldo:,.2f}") Abono: ${abono_capital:,.2f}")
