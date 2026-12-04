@@ -1,0 +1,31 @@
+# 🏦 Calculadora de Intereses y Simulador de Préstamos
+
+Programa desarrollado en **Python** que funciona como una calculadora financiera de préstamos. El sistema permite calcular la cuota mensual fija, el total de intereses generados, el monto total a pagar al finalizar el crédito y desglosa el comportamiento de la deuda mes con mes mediante una tabla de amortización.
+
+---
+
+## 📋 Datos de entrada requeridos
+
+Para realizar la simulación, el programa solicita al usuario tres datos fundamentales:
+1. **Monto del préstamo ($P$):** Cantidad total de dinero solicitada.
+2. **Plazo en meses ($n$):** Duración total del préstamo en mensualidades.
+3. **Tasa de interés mensual ($i$):** Porcentaje de interés aplicado cada mes sobre el saldo restante.
+
+---
+
+## ✨ Características principales
+
+* **Cálculo de cuota fija mensual:** Implementa la fórmula estándar de amortización bancaria:
+  $$C = P \cdot \frac{i}{1 - (1 + i)^{-n}}$$
+* **Tabla de amortización detallada:** Muestra en consola una tabla alineada columna por columna (`Mes | Cuota | Interés | Abono Capital | Saldo Restante`) para visualizar cuánto dinero se destina a intereses y cuánto reduce realmente la deuda en cada pago.
+* **Resumen financiero:** Al finalizar la tabla, presenta el monto original solicitado, el total acumulado de intereses y el monto total desembolsado.
+* **Validación contra errores:** El sistema evita cierres inesperados si el usuario ingresa texto o símbolos en lugar de números, y bloquea valores negativos o iguales a cero.
+
+---
+
+## 🚀 Cómo ejecutar el proyecto
+
+1. Asegúrate de tener **Python 3** instalado en tu computadora.
+2. Descarga o clona este repositorio:
+   ```bash
+   git clone [https://github.com/tu-usuario/tu-repositorio.git](https://github.com/tu-usuario/tu-repositorio.git)
