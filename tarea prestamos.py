@@ -45,10 +45,20 @@ print(f"{'Mes':<6} | {'Cuota':>14} | {'Interés':>14} | {'Abono Capital':>16} | 
 print("-" * 78)
 
 saldo = cantidad
+total_interes = 0
+total_pagado = 0
+
 for mes in range(1, meses + 1):
     interes_mes = saldo * tasa_decimal
     abono_capital = cuota - interes_mes
     saldo = max(0, saldo - abono_capital)
+    total_interes += interes_mes
+    total_pagado += cuota
     print(f"{mes:<6} | ${cuota:>13,.2f} | ${interes_mes:>13,.2f} | ${abono_capital:>15,.2f} | ${saldo:>15,.2f}")
 
 print("=" * 78)
+print(f"\nRESUMEN DEL PRÉSTAMO:")
+print(f"  • Monto solicitado:   ${cantidad:,.2f}")
+print(f"  • Total de intereses: ${total_interes:,.2f}")
+print(f"  • Monto total pagado: ${total_pagado:,.2f}")
+print("-" * 60)
