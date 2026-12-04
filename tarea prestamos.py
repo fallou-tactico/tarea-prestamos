@@ -5,7 +5,13 @@ print("\n¡Bienvenido! Este programa te ayudará a calcular el interés")
 print("y el monto total a pagar de tu préstamo.\n")
 print("-" * 60)
 
-cantidad = float(input("1. ¿Cuánto dinero solisitaste ?: $"))
+while True:
+    try:
+        cantidad = float(input("1. ¿Cuánto dinero solisitaste ?: $"))
+        break
+    except ValueError:
+        print("Error: Por favor ingresa solo números  (ej. 9000 o 1879.50).")
+
 meses = int(input("2. ¿A cuántos meses de plazo pediste el prestamo?: "))
 interes = float(input("3. ¿Cuál es la tasa de interés mensual que te dieron (%)?: "))
 
