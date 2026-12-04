@@ -44,8 +44,6 @@ print("\n" + "=" * 78)
 print(f"{'Mes':<6} | {'Cuota':>14} | {'Interés':>14} | {'Abono Capital':>16} | {'Saldo Restante':>16}")
 print("-" * 78)
 
-tasa_decimal = interes / 100
-
-cuota = cantidad * (tasa_decimal / (1 - (1 + tasa_decimal) ** -meses))
-print(f"\nTu cuota mensual fija será de: ${cuota:,.2f}")meses))
-print(f"\nTu cuota mensual fija será de: ${cuota:,.2f}")
+saldo = cantidad
+for mes in range(1, meses + 1):
+    print(f"Mes {mes}"),.2f}")
