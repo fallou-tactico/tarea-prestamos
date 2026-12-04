@@ -13,3 +13,6 @@ print("-" * 60)
 print("¡Datos registrados correctamente!")
 
 tasa_decimal = interes / 100
+
+cuota = cantidad * (tasa_decimal / (1 - (1 + tasa_decimal) ** -meses))
+print(f"\nTu cuota mensual fija será de: ${cuota:,.2f}")
